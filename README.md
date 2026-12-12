@@ -22,6 +22,14 @@ python3 -m http.server 8000 --directory site
 
 Then open http://localhost:8000.
 
+To have the page update each time you save HTML, CSS or JavaScript, use Vite instead. It needs Node, and a connection the first time; after that, add `--offline` after `npx` to run it without one.
+
+```bash
+npx vite@8 site --port 8000
+```
+
+The page works offline. The archived 2017 page in `site/2017/` loads Bokeh from its CDN, so its charts need a connection.
+
 ## Refresh the data
 
 Both scripts use only the Python standard library.
